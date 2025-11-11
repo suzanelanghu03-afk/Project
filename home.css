@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: bisque;
+    color: rgb(175, 100, 20);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+nav a{
+    color: rgb(175, 100, 20);
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    text-decoration: none;
+}
+.caption{
+    display: flex;
+    flex-direction: column;
+    font-size: 40px;
+    text-align: center;
+    color: brown;
+}
+.small_cap{
+    color: rgb(211, 81, 34);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+.intro{
+    background-image: url(https://img.freepik.com/free-photo/hands-holding-music-instruments_53876-148189.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+    background-size: cover;
+    padding: 200px;
+}
+main{
+    background-color: rgb(147, 105, 74);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.category1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.category2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.topic{
+    padding: 20px;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.products{
+    background-color: white;
+    margin: 15px;
+    text-align: center;
+    border: 5px solid bisque;
+    border-radius: 10px;
+    width: 300px;
+    
+}
+.item_name{
+    background-color: antiquewhite;
+}
+.pro_img{
+    width: 200px;
+    height: 150px;
+}
+.item{
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.price1{
+    font-size: 17px;
+    color: grey;
+    text-decoration: line-through;
+}
+.price2{
+    font-size: 19px;
+    font-weight: bold;
+}
+footer{
+    background-color: bisque;
+    padding: 20px;
+    font-size: 20px;
+    color: rgb(175, 100, 20);
+    text-align: center;
+}
+footer a{
+    text-decoration: none;
+    color: orange;
+    font-size: 15px;
+}
+@media screen and (max-width: 767px){
+    header{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 5px;
+    }
+    nav a{
+        font-size: 15px;
+        padding: 10px;
+    }
+    .caption{
+        font-size: 20px;
+        text-align: center;
+    }
+    .small_cap{
+        font-size: 20px;
+    }
+    .intro{
+        padding: 40px;
+    }
+    .topic{
+        text-align: center;
+        font-size: 30px;
+    }
+    .category1{
+        display: flex;
+        flex-direction: column;
+    }
+    .category2{
+        display: flex;
+        flex-direction: column;
+    }
+    .products{
+        border-radius: 2px;
+        margin: 8px;
+        width: 300px;
+    }
+    .item{
+        font-size: 20px;
+    }
+    .item_name p{
+        font-size: 25px;
+    }
+}
+@media screen and (max-width: 1023px) and (min-width: 768px){
+    .products{
+        width: 200px;
+    }
+    .intro{
+        background-size: cover;
+        background-position: center;
+        padding: 30px;
+    }
+    .pro_img{
+        width: 150px;
+    }
+}
